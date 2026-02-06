@@ -1,0 +1,7 @@
+{
+  "name": "Nexus Finance Dashboard",
+  "description": "A world-class personal finance and banking application featuring real-time spending analytics, wallet management, and AI-powered financial insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
